@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Dynamic Color Palette */
+  --primary: #2D5A27;
+  --primary-light: #4A7C44;
+  --primary-dark: #1E3D1A;
+  --secondary: #5D4037;
+  --accent: #F4BA13;
+  --accent-light: #FFD54F;
+  --bg-main: #FCF9F2;
+  --bg-surface: #FFFFFF;
+  --bg-mint: #F0F7F0;
+  --text-main: #2C3E50;
+  --text-muted: #7F8C8D;
+  --border: #E0EADD;
+  --success: #27AE60;
+  --warning: #F39C12;
+  --danger: #E74C3C;
+  
+  /* Shadows & Glassmorphism */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px rgba(45, 90, 39, 0.1);
+  --shadow-lg: 0 10px 25px rgba(45, 90, 39, 0.15);
+  --glass: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.2);
+
+  /* Typography */
+  --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Layout */
+  --nav-height: 70px;
+  --safe-area-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-main: #0F1D0E;
+    --bg-surface: #1A2C18;
+    --bg-mint: #1E311C;
+    --text-main: #ECF0F1;
+    --text-muted: #BDC3C7;
+    --border: #2D3E2B;
+    --glass: rgba(26, 44, 24, 0.8);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Base Layout for Mobile First */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(var(--nav-height) + 20px + var(--safe-area-bottom));
+}
+
+.container {
+  width: 100%;
+  max-width: 500px; /* Mobile focused max width */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Typography Utilities */
+h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--primary); }
+h2 { font-size: 1.4rem; font-weight: 600; margin-bottom: 0.5rem; }
+h3 { font-size: 1.1rem; font-weight: 600; }
+p { font-size: 0.95rem; }
+
+/* Component Styles */
+.card {
+  background: var(--bg-surface);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+  margin-bottom: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:active {
+  transform: scale(0.98);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: var(--font-main);
+  gap: 8px;
+}
+
+.btn-primary { background: var(--primary); color: white; }
+.btn-accent { background: var(--accent); color: var(--secondary); }
+.btn-large { width: 100%; font-size: 1.1rem; padding: 16px; border-radius: 16px; }
+
+/* Animations */
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.7; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite ease-in-out;
+}
+
+/* Glass Header */
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 100;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Bottom Nav */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: var(--bg-surface);
+  height: var(--nav-height);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 10px;
+  padding-bottom: var(--safe-area-bottom);
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.05);
+  z-index: 1000;
+  border-top: 1px solid var(--border);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  gap: 4px;
+  transition: color 0.2s ease;
+}
+
+.nav-item.active {
+  color: var(--primary);
+}
+
+.icon-wrapper {
+  padding: 8px;
+  border-radius: 12px;
+  transition: background 0.2s ease;
+}
+
+.nav-item.active .icon-wrapper {
+  background: var(--bg-mint);
+}
