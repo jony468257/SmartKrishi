@@ -17,6 +17,21 @@ class User extends Authenticatable
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
 
+    public function crops()
+    {
+        return $this->hasMany(Crop::class);
+    }
+
+    public function livestock()
+    {
+        return $this->hasMany(Livestock::class);
+    }
+
+    public function posts()
+    {
+        return $this->hasMany(Post::class);
+    }
+
     /**
      * Get the attributes that should be cast.
      *

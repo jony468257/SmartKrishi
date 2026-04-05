@@ -1,0 +1,72 @@
+{
+  "users": [
+    { "id": 1, "name": "Farmer Jony", "email": "jony@farm.com", "role": "farmer", "created_at": "2026-01-10T10:00:00Z" },
+    { "id": 2, "name": "Dr. Sarah Green", "email": "sarah@agri.com", "role": "expert", "created_at": "2026-02-15T09:30:00Z" },
+    { "id": 3, "name": "Expert Mike", "email": "mike@agri.com", "role": "expert", "created_at": "2026-03-01T14:20:00Z" }
+  ],
+  "crops": [
+    { "id": 1, "user_id": 1, "name": "Yellow Corn", "sowing_date": "2026-03-15", "fertilizer": "NPK 10-10-10", "water_schedule": "Every 2 days", "harvest_date": "2026-06-15" },
+    { "id": 2, "user_id": 1, "name": "Organic Soybeans", "sowing_date": "2026-03-20", "fertilizer": "Compost", "water_schedule": "Every 3 days", "harvest_date": "2026-07-01" },
+    { "id": 3, "user_id": 1, "name": "Wheat (Winter)", "sowing_date": "2026-04-01", "fertilizer": "Organic Manure", "water_schedule": "Weekly", "harvest_date": "2026-08-10" },
+    { "id": 4, "user_id": 1, "name": "Potatoes", "sowing_date": "2026-02-10", "fertilizer": "NPK 15-15-15", "water_schedule": "Daily", "harvest_date": "2026-05-20" },
+    { "id": 5, "user_id": 1, "name": "Rice (Basmati)", "sowing_date": "2026-03-05", "fertilizer": "Urea", "water_schedule": "Daily", "harvest_date": "2026-09-05" }
+  ],
+  "livestock": [
+    { "id": 1, "user_id": 1, "name": "Cattle #B12", "type": "Cattle", "birth_date": "2024-05-12", "health_status": "Healthy", "vaccination_due": "2026-04-15" },
+    { "id": 2, "user_id": 1, "name": "Sheep #S05", "type": "Sheep", "birth_date": "2025-02-10", "health_status": "Excellent", "vaccination_due": "2026-05-10" },
+    { "id": 3, "user_id": 1, "name": "Poultry #P88", "type": "Poultry", "birth_date": "2025-11-20", "health_status": "Healthy", "vaccination_due": "2026-04-10" },
+    { "id": 4, "user_id": 1, "name": "Goats #G22", "type": "Goat", "birth_date": "2025-01-15", "health_status": "Stable", "vaccination_due": "2026-06-20" },
+    { "id": 5, "user_id": 1, "name": "Pigs #H10", "type": "Pig", "birth_date": "2025-03-01", "health_status": "Healthy", "vaccination_due": "2026-04-05" }
+  ],
+  "market_prices": [
+    { "id": 1, "item_name": "Yellow Corn", "item_type": "crop", "price": 210.50, "location": "Central Valley", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 2, "item_name": "Live Cattle (Angus)", "item_type": "livestock", "price": 1250.00, "location": "Northern Highlands", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 3, "item_name": "Organic Soybeans", "item_type": "crop", "price": 480.00, "location": "East Plains", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 4, "item_name": "Sheep (Merino)", "item_type": "livestock", "price": 320.00, "location": "Western Slopes", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 5, "item_name": "Wheat (Winter)", "item_type": "crop", "price": 315.75, "location": "South Basin", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 6, "item_name": "Goats (Boer)", "item_type": "livestock", "price": 210.00, "location": "Central Valley", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 7, "item_name": "Potatoes (Russet)", "item_type": "crop", "price": 85.20, "location": "Northern Highlands", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 8, "item_name": "Pigs (Berkshire)", "item_type": "livestock", "price": 540.00, "location": "East Plains", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 9, "item_name": "Rice (Basmati)", "item_type": "crop", "price": 620.00, "location": "South Basin", "updated_at": "2026-04-02T08:00:00Z" },
+    { "id": 10, "item_name": "Poultry (Broiler)", "item_type": "livestock", "price": 5.50, "location": "Western Slopes", "updated_at": "2026-04-02T08:00:00Z" }
+  ],
+  "tutorials": [
+    { "id": 1, "title": "Maize Planting Tips", "category": "crop", "type": "video", "link": "https://example.com/v1", "description": "Best practices for corn.", "created_at": "2026-03-10T10:00:00Z" },
+    { "id": 2, "title": "Rice Paddy Prep", "category": "crop", "type": "video", "link": "https://example.com/v2", "description": "Preparing your paddy.", "created_at": "2026-03-11T10:00:00Z" },
+    { "id": 3, "title": "Wheat Harvesting", "category": "crop", "type": "video", "link": "https://example.com/v3", "description": "When to harvest wheat.", "created_at": "2026-03-12T10:00:00Z" },
+    { "id": 4, "title": "Crop Rotation Guide", "category": "crop", "type": "blog", "link": "https://example.com/b1", "description": "Soil health tips.", "created_at": "2026-03-13T10:00:00Z" },
+    { "id": 5, "title": "Organic Farming 101", "category": "crop", "type": "blog", "link": "https://example.com/b2", "description": "Starting organic.", "created_at": "2026-03-14T10:00:00Z" },
+    { "id": 6, "title": "Grain Storage", "category": "crop", "type": "blog", "link": "https://example.com/b3", "description": "Keep grains fresh.", "created_at": "2026-03-15T10:00:00Z" },
+    { "id": 7, "title": "Cattle Feeding", "category": "livestock", "type": "video", "link": "https://example.com/v4", "description": "Nutritional needs.", "created_at": "2026-03-16T10:00:00Z" },
+    { "id": 8, "title": "Sheep Shearing", "category": "livestock", "type": "video", "link": "https://example.com/v5", "description": "Proper technique.", "created_at": "2026-03-17T10:00:00Z" },
+    { "id": 9, "title": "Poultry Vaccination", "category": "livestock", "type": "video", "link": "https://example.com/v6", "description": "Health first.", "created_at": "2026-03-18T10:00:00Z" },
+    { "id": 10, "title": "Pig Health Signs", "category": "livestock", "type": "blog", "link": "https://example.com/b4", "description": "Spotting illness.", "created_at": "2026-03-19T10:00:00Z" },
+    { "id": 11, "title": "Goat Breeding", "category": "livestock", "type": "blog", "link": "https://example.com/b5", "description": "Successful breeding.", "created_at": "2026-03-20T10:00:00Z" },
+    { "id": 12, "title": "Daily Herd Check", "category": "livestock", "type": "blog", "link": "https://example.com/b6", "description": "Routine checks.", "created_at": "2026-03-21T10:00:00Z" },
+    { "id": 13, "title": "Liquid NPK Mix", "category": "fertilizer", "type": "video", "link": "https://example.com/v7", "description": "Application guide.", "created_at": "2026-03-22T10:00:00Z" },
+    { "id": 14, "title": "Composting Masterclass", "category": "fertilizer", "type": "video", "link": "https://example.com/v8", "description": "Black gold secrets.", "created_at": "2026-03-23T10:00:00Z" },
+    { "id": 15, "title": "Urea Application", "category": "fertilizer", "type": "video", "link": "https://example.com/v9", "description": "Dos and don'ts.", "created_at": "2026-03-24T10:00:00Z" },
+    { "id": 16, "title": "Soil pH and Fertilizer", "category": "fertilizer", "type": "blog", "link": "https://example.com/b7", "description": "Science of soil.", "created_at": "2026-03-25T10:00:00Z" },
+    { "id": 17, "title": "Slow Release Benefits", "category": "fertilizer", "type": "blog", "link": "https://example.com/b8", "description": "Efficiency tips.", "created_at": "2026-03-26T10:00:00Z" },
+    { "id": 18, "title": "Manure vs Synthetic", "category": "fertilizer", "type": "blog", "link": "https://example.com/b9", "description": "The big debate.", "created_at": "2026-03-27T10:00:00Z" },
+    { "id": 19, "title": "Neem Oil Sprays", "category": "pesticide", "type": "video", "link": "https://example.com/v10", "description": "Natural protection.", "created_at": "2026-03-28T10:00:00Z" },
+    { "id": 20, "title": "Identifying Aphids", "category": "pesticide", "type": "video", "link": "https://example.com/v11", "description": "Spot the tiny pests.", "created_at": "2026-03-29T10:00:00Z" },
+    { "id": 21, "title": "Safety with Pesticides", "category": "pesticide", "type": "video", "link": "https://example.com/v12", "description": "Proper usage.", "created_at": "2026-03-30T10:00:00Z" },
+    { "id": 22, "title": "Integrated Pest Mgmt", "category": "pesticide", "type": "blog", "link": "https://example.com/b10", "description": "The IPM approach.", "created_at": "2026-03-31T10:00:00Z" },
+    { "id": 23, "title": "Seasonal Pest Cycles", "category": "pesticide", "type": "blog", "link": "https://example.com/b11", "description": "Predicting trouble.", "created_at": "2026-04-01T10:00:00Z" },
+    { "id": 24, "title": "Fungal Spot Guide", "category": "pesticide", "type": "blog", "link": "https://example.com/b12", "description": "Curing blight.", "created_at": "2026-04-02T10:00:00Z" }
+  ],
+  "forum_posts": [
+    { "id": 1, "user_id": 1, "user_name": "Farmer Jony", "title": "Tomato Blight Help", "content": "My tomatoes are developing brown spots on the leaves. Is this early blight? Any organic remedies?", "created_at": "2026-04-01T20:00:00Z", "likes": 12 },
+    { "id": 2, "user_id": 1, "user_name": "Farmer Jony", "title": "Best Feed for Dairy Cows", "content": "What's the best local forage for improving milk yield in Holstein Friesians?", "created_at": "2026-04-02T08:00:00Z", "likes": 8 },
+    { "id": 3, "user_id": 2, "user_name": "Dr. Sarah Green", "title": "NPK Application Timing", "content": "Quick tip: Always apply NPK fertilizer during the early morning or late evening to prevent evaporation.", "created_at": "2026-04-02T10:00:00Z", "likes": 45 }
+  ],
+  "forum_comments": [
+    { "id": 1, "post_id": 1, "user_id": 2, "user_name": "Dr. Sarah Green", "comment": "Yes, looks like blight. Try a neem oil spray mixed with baking soda.", "created_at": "2026-04-01T21:00:00Z", "likes": 5 },
+    { "id": 2, "post_id": 1, "user_id": 3, "user_name": "Expert Mike", "comment": "Make sure you prune the infected leaves and destroy them, don't compost them!", "created_at": "2026-04-01T22:00:00Z", "likes": 3 },
+    { "id": 3, "post_id": 2, "user_id": 3, "user_name": "Expert Mike", "comment": "Alfalfa and clover are excellent choices for higher protein content.", "created_at": "2026-04-02T09:00:00Z", "likes": 4 },
+    { "id": 4, "post_id": 2, "user_id": 2, "user_name": "Dr. Sarah Green", "comment": "Supplemental maize silage also works wonders during the dry season.", "created_at": "2026-04-02T09:30:00Z", "likes": 2 },
+    { "id": 5, "post_id": 3, "user_id": 1, "user_name": "Farmer Jony", "comment": "Thanks Dr. Sarah! Does this apply to liquid fertilizers too?", "created_at": "2026-04-02T11:00:00Z", "likes": 1 },
+    { "id": 6, "post_id": 3, "user_id": 3, "user_name": "Expert Mike", "comment": "Yes, especially for foliar sprays to avoid leaf burn.", "created_at": "2026-04-02T11:30:00Z", "likes": 3 }
+  ]
+}
